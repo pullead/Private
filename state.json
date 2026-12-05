@@ -2,12 +2,12 @@
   "threads": {
     "main": {
       "error_count": 0,
-      "last_checked_at": "2026-12-06T01:59:54.623343+09:00",
+      "last_checked_at": "2026-12-06T08:08:39.701652+09:00",
       "last_daily_digest_date": "2026-07-02",
       "last_error_at": "",
-      "last_seen_hash": "34d90a63698b021d44be4f34b7fa17a590e9f9ce68a48c4a0cd128ab21acab9c",
+      "last_seen_hash": "f9be6ed8e1a690e7b81667285c45fbe0cd954a493591011dda3e11e072229419",
       "last_seen_res_no": 1000,
-      "last_success_at": "2026-12-06T01:59:54.623343+09:00",
+      "last_success_at": "2026-12-06T08:08:39.701652+09:00",
       "new_count_today": 15,
       "thread_url": ""
     }
